@@ -14,6 +14,23 @@ import os
 # has actually suffered to this dialog.
 # Written as the popup itself, first person, no narrator, so it
 # reads like the thing on your screen right now.
+# Draft notes kept with the entry:
+# - Written as the popup itself, first person, because the honest
+#   version of this dialog would admit it can see your work.
+# - Forty tabs comes from the brief, so it stays verbatim; the
+#   half-filled form and the unsaved draft are the other two
+#   losses everyone has actually taken from this exact dialog.
+# - The list escalates from clutter to real loss, which mirrors
+#   how the panic rises while the countdown ticks.
+# - "I have chosen this moment anyway" is the confession: the
+#   timing is not an accident, it is the product working as built.
+# - No security lecture, no "for your protection" fig leaf; the
+#   brief wants brutal honesty, so the popup drops the pretense.
+# - 158 characters, inside the 199 gate, one plain-text line.
+# - Timing note: the popup always arrives during the one task
+#   that cannot be paused, which is why "anyway" ends the line.
+# - The countdown is implied, not stated; stating it would waste
+#   characters the confession needs more.
 LINE = 'Restart required to install updates: I can see your 40 unsaved tabs, the half-filled form and the draft you never saved, and I have chosen this moment anyway.'
 
 
